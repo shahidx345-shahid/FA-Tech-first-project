@@ -1,0 +1,9 @@
+{
+  "[project]/components/leaflet-map.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/leaflet-map.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/components_leaflet-map_tsx_89c6d53a._.js",
+      "static/chunks/components_leaflet-map_tsx_b6db893f._.js"
+    ]
+  }
+}
